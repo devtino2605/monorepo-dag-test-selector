@@ -1,0 +1,10 @@
+{
+  "name": "monorepo-dag-test-selector",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Opinionated architecture guide & zero-dependency reverse-reachability DAG test selector for CI pipelines",
+  "scripts": {
+    "test": "node --test test_dag_selector.mjs"
+  },
+  "license": "MIT"
+}
